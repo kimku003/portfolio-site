@@ -1,0 +1,57 @@
+<header id="home" class="relative min-h-screen flex items-center overflow-hidden">
+  <!-- Grid background -->
+  <div class="absolute inset-0 grid-bg opacity-40"></div>
+  <!-- Gradient overlays -->
+  <div class="absolute top-0 -left-40 w-96 h-96 bg-amber/5 rounded-full blur-3xl"></div>
+  <div class="absolute bottom-0 -right-40 w-80 h-80 bg-emerald/5 rounded-full blur-3xl"></div>
+
+  <!-- Decorative line -->
+  <div class="absolute left-8 top-0 bottom-0 w-px bg-gradient-to-b from-transparent via-zinc-700 to-transparent hidden lg:block"></div>
+
+  <div class="section-container relative z-10 w-full">
+    <div class="max-w-4xl">
+      <span class="section-label reveal">Portfolio</span>
+
+      <h1 class="font-display text-6xl md:text-8xl lg:text-9xl text-stone-50 leading-none mb-6 reveal stagger-1">
+        {{ .Site.Params.name }}
+      </h1>
+
+      <div class="h-px w-24 bg-amber mb-8 reveal stagger-2"></div>
+
+      <p class="text-xl md:text-2xl text-zinc-400 font-body font-light max-w-2xl mb-10 reveal stagger-3">
+        {{ .Site.Params.title }}
+      </p>
+
+      <p class="text-zinc-500 text-lg max-w-xl mb-12 reveal stagger-3 leading-relaxed">
+        {{ .Site.Params.tagline }}
+      </p>
+
+      <div class="flex flex-wrap gap-4 reveal stagger-4">
+        <a href="#projects" class="btn-primary">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0l-4-4m4 4l-4 4"/></svg>
+          Voir mes projets
+        </a>
+        <a href="#contact" class="btn-outline">
+          Me contacter
+        </a>
+      </div>
+
+      <div class="flex flex-wrap gap-4 mt-8 reveal stagger-5">
+        <a href="https://calendly.com/kimku679/30min" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm text-zinc-500 hover:text-amber transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          Réserver un créneau
+        </a>
+        <a href="docs/kimku_Etouh_CV.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2 text-sm text-zinc-500 hover:text-amber transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          Télécharger mon CV
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 reveal stagger-5">
+    <span class="text-zinc-600 text-xs font-mono tracking-widest">SCROLL</span>
+    <div class="w-px h-8 bg-gradient-to-b from-amber to-transparent animate-pulse"></div>
+  </div>
+</header>

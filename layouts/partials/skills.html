@@ -1,0 +1,30 @@
+<section id="skills" class="section-padding relative">
+  <div class="section-container">
+    <div class="reveal">
+      <span class="section-label">Compétences</span>
+      <h2 class="section-title mb-16">Ma stack technique</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-8">
+      {{ $categories := dict "frontend" "Frontend" "backend" "Backend" "tools" "Outils" }}
+      {{ $colors := dict "frontend" "text-amber border-amber/30" "backend" "text-emerald border-emerald/30" "tools" "text-blue-400 border-blue-400/30" }}
+      {{ $bgcolors := dict "frontend" "bg-amber/5" "backend" "bg-emerald/5" "tools" "bg-blue-400/5" }}
+      {{ $dotcolors := dict "frontend" "bg-amber" "backend" "bg-emerald" "tools" "bg-blue-400" }}
+
+      {{ range $cat, $label := $categories }}
+      {{ $skills := index $.Site.Data.portfolio.skills $cat }}
+      <div class="glass-card p-8 reveal stagger-{{ if eq $cat "frontend" }}1{{ else if eq $cat "backend" }}2{{ else }}3{{ end }}">
+        <h3 class="font-display text-xl text-stone-100 mb-6 flex items-center gap-3">
+          <span class="w-2 h-2 rounded-full {{ index $dotcolors $cat }}"></span>
+          {{ $label }}
+        </h3>
+        <div class="flex flex-wrap gap-2">
+          {{ range $skills }}
+          <span class="tech-tag {{ index $colors $cat }}">{{ .name }}</span>
+          {{ end }}
+        </div>
+      </div>
+      {{ end }}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface text-stone-100 font-body antialiased;
+  }
+
+  ::selection {
+    @apply bg-amber/30 text-stone-50;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-surface;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-zinc-700 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-zinc-500;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-6xl mx-auto px-6 lg:px-8;
+  }
+
+  .section-padding {
+    @apply py-24 lg:py-32;
+  }
+
+  .section-label {
+    @apply text-amber font-mono text-sm tracking-widest uppercase mb-4 block;
+  }
+
+  .section-title {
+    @apply font-display text-4xl md:text-5xl lg:text-6xl text-stone-50 leading-tight;
+  }
+
+  .glass-card {
+    @apply bg-surface-light/60 backdrop-blur-sm border border-zinc-800 rounded-xl;
+  }
+
+  .tech-tag {
+    @apply inline-block px-3 py-1 text-xs font-mono rounded-full border border-zinc-700 
+           text-zinc-400 hover:text-amber hover:border-amber/50 transition-all duration-300;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 px-6 py-3 bg-amber text-stone-900 
+           font-semibold rounded-lg hover:bg-amber-light transition-all duration-300 
+           shadow-lg shadow-amber/20 hover:shadow-amber/30;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 px-6 py-3 border border-zinc-600 text-stone-200 
+           rounded-lg hover:border-amber hover:text-amber transition-all duration-300;
+  }
+
+  .social-link {
+    @apply w-10 h-10 flex items-center justify-center rounded-full 
+           border border-zinc-700 text-zinc-400 hover:text-amber hover:border-amber 
+           transition-all duration-300;
+  }
+
+  /* Grid background for hero */
+  .grid-bg {
+    background-image: linear-gradient(rgba(245, 158, 11, 0.03) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(245, 158, 11, 0.03) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  /* Animated gradient border for project cards */
+  .project-card {
+    @apply relative overflow-hidden rounded-xl border border-zinc-800 bg-surface-light/40
+           transition-all duration-500;
+  }
+  .project-card::before {
+    content: '';
+    @apply absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-amber to-transparent
+           opacity-0 transition-opacity duration-500;
+  }
+  .project-card:hover::before {
+    @apply opacity-100;
+  }
+  .project-card:hover {
+    @apply border-zinc-700 shadow-lg shadow-amber/5 translate-y-[-4px];
+  }
+
+  /* Staggered animation delays */
+  .stagger-1 { animation-delay: 0.1s; }
+  .stagger-2 { animation-delay: 0.2s; }
+  .stagger-3 { animation-delay: 0.3s; }
+  .stagger-4 { animation-delay: 0.4s; }
+  .stagger-5 { animation-delay: 0.5s; }
+  .stagger-6 { animation-delay: 0.6s; }
+}
+
+/* Smooth section reveal on scroll */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

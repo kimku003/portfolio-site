@@ -1,0 +1,245 @@
+name: "Kim ku ETOUH"
+title: "Développeur Fullstack & Mobile"
+tagline: "Je crée des expériences web et mobiles modernes et interactives avec des technologies de pointe."
+
+hero:
+  ctas:
+    - label: "Voir mes projets"
+      href: "#projects"
+      primary: true
+    - label: "Me contacter"
+      href: "#contact"
+      primary: false
+  actions:
+    - label: "Réserver un créneau"
+      href: "https://calendly.com/kimku679/30min"
+      icon: "calendar"
+    - label: "Télécharger mon CV"
+      href: "docs/kimku_Etouh_CV.pdf"
+      icon: "download"
+
+services:
+  - title: "Développement Web"
+    desc: "Solutions sur mesure pour vos besoins"
+    icon: "code"
+  - title: "Responsive Design"
+    desc: "Adapté à tous les appareils"
+    icon: "device"
+  - title: "Performances"
+    desc: "Applications rapides et fluides"
+    icon: "zap"
+  - title: "Backend Solide"
+    desc: "API robustes et sécurisées"
+    icon: "server"
+  - title: "Bases de Données"
+    desc: "Optimisées et évolutives"
+    icon: "database"
+  - title: "UI/UX Design"
+    desc: "Expériences utilisateur intuitives"
+    icon: "palette"
+
+lighthouse:
+  performance: 90
+  best_practices: 95
+  accessibility: 100
+
+about:
+  image: "images/me.png"
+  bio: "Avec une panoplie de projets créés, j'ai eu l'opportunité de travailler sur divers projets allant des simples sites vitrines aux applications web et android complexes. Mon approche combine créativité et rigueur technique pour offrir des solutions optimales."
+  experience: "3+ ans dans le développement web fullstack"
+  projects_count: "30+ projets réalisés avec succès"
+  philosophy: "Je crois en un développement centré sur l'utilisateur, où chaque ligne de code a un impact sur l'expérience finale. La performance, l'accessibilité et la maintenabilité sont au cœur de ma pratique."
+  quote: "Le code est une forme d'art, où la logique rencontre la créativité."
+
+skills:
+  frontend:
+    - name: "React"
+      level: 5
+    - name: "Vue.js"
+      level: 4
+    - name: "JavaScript"
+      level: 5
+    - name: "HTML5"
+      level: 5
+    - name: "CSS3"
+      level: 5
+    - name: "SASS"
+      level: 4
+    - name: "Tailwind"
+      level: 5
+    - name: "Flutter"
+      level: 3
+    - name: "Flet"
+      level: 3
+  backend:
+    - name: "Node.js"
+      level: 4
+    - name: "MySQL, PostgreSQL"
+      level: 4
+    - name: "Python"
+      level: 4
+    - name: "Firebase & Supabase"
+      level: 4
+    - name: "REST API"
+      level: 5
+    - name: "GraphQL"
+      level: 3
+  tools:
+    - name: "Git"
+      level: 5
+    - name: "GitHub"
+      level: 5
+    - name: "Docker"
+      level: 3
+    - name: "CLI"
+      level: 4
+    - name: "Dreamflow"
+      level: 3
+    - name: "Firebase Studio"
+      level: 3
+
+github:
+  main:
+    username: "kimku003"
+    image: "images/github_contributions_overview/kimku003.png"
+  alt:
+    username: "joykim003"
+    image: "images/github_contributions_overview/joykim003.png"
+
+projects:
+  - title: "VivinouAPI"
+    desc: "API Django pour partager des recettes béninoises."
+    tags: ["Django", "Ninja", "PostgreSQL"]
+    category: "Fullstack"
+    link: "https://vivinouapi.onrender.com/"
+    image: ""
+  - title: "DevToolSuite"
+    desc: "Suite d'outils pour développeurs, disponible en PWA."
+    tags: ["React", "PWA"]
+    category: "Frontend"
+    link: "https://devtool-suite.onrender.com/"
+    image: ""
+  - title: "Mexylux"
+    desc: "E-commerce simulateur & cockpit de course : catalogue, panier, paiement."
+    tags: ["Python"]
+    category: "Fullstack"
+    link: "https://mexylux.onrender.com/"
+    image: ""
+  - title: "Goodbody"
+    desc: "Gestion de salle de gym : réservations, rendez-vous, génération de reçus PDF."
+    tags: ["Django", "PostgreSQL"]
+    category: "Fullstack"
+    link: "#"
+    image: ""
+  - title: "Timeprogress"
+    desc: "Application de visualisation de la progression de l'année."
+    tags: ["React + Vite", "Framer Motion"]
+    category: "Frontend"
+    link: "https://timeprogress-f00i.onrender.com/"
+    image: ""
+  - title: "React Filigrane"
+    desc: "Outil d'ajout de filigrane pour la sécurité des documents."
+    tags: ["React + Vite"]
+    category: "Frontend"
+    link: "https://react-filigrane.onrender.com/"
+    image: ""
+  - title: "Home Fit"
+    desc: "Application d'entraînement à domicile."
+    tags: ["React + Vite"]
+    category: "Frontend"
+    link: "https://homefit-i4wx.onrender.com/"
+    image: ""
+  - title: "FindPharma"
+    desc: "Recherche de centres de santé ou pharmacies ouvertes dans une région précise."
+    tags: ["React + Vite", "Typescript", "Supabase"]
+    category: "Fullstack"
+    link: "https://findpharma.onrender.com/"
+    image: "images/findpharma/home.png"
+  - title: "Digimarket"
+    desc: "Marketplace complet pour la vente, l'achat et la promotion des produits et services digitaux."
+    tags: ["React + Vite", "Typescript", "PostgreSQL"]
+    category: "Fullstack"
+    link: "https://digimarket-v52q.onrender.com"
+    image: ""
+  - title: "Wanderlust"
+    desc: "Plateforme de voyage complète pour planifier et suivre vos voyages."
+    tags: ["React", "Gemini", "AI"]
+    category: "Fullstack"
+    link: "https://wanderlust-mtfe.onrender.com/"
+    image: "images/wanderlust/home.png"
+  - title: "AI Smartlink"
+    desc: "Générateur de liens intelligents piloté par IA avec analytique."
+    tags: ["React", "Node.js", "PostgreSQL"]
+    category: "Fullstack"
+    link: "https://aismartlink.vercel.app/"
+    image: "images/aismartlink/cover.svg"
+  - title: "Slidecast"
+    desc: "Plateforme de partage de présentations avec gestion des sessions et paiements."
+    tags: ["Next.js", "Tailwind", "Stripe"]
+    category: "Fullstack"
+    link: "https://slidecast.vercel.app/"
+    image: "images/slidecast/index.png"
+  - title: "Swiftride"
+    desc: "Application de mise en relation pour trajets à la demande."
+    tags: ["Next.js", "Tailwind", "Supabase"]
+    category: "Frontend"
+    link: "#"
+    image: "images/swiftride/index.png"
+  - title: "AI CV Builder"
+    desc: "Générateur de CV en temps réel avec plusieurs thèmes professionnels."
+    tags: ["React", "Tailwind"]
+    category: "Fullstack"
+    link: "https://github.com/joykim003/Cv-builder"
+    image: "images/ai_cv_builder/index.png"
+  - title: "Sunlight"
+    desc: "Plateforme de présentation de l'agence Sunlight de Photographie."
+    tags: []
+    category: "Frontend"
+    link: "https://sunlight-pro.vercel.app"
+    image: "images/sunlight/home.png"
+  - title: "Bénin Data"
+    desc: "Plateforme de visualisations et rapports interactifs."
+    tags: []
+    category: "Frontend"
+    link: "#"
+    image: "images/benin_data/overview.png"
+  - title: "Socialverse"
+    desc: "Expérimentation de fonctionnalités sociales modernes."
+    tags: []
+    category: "Frontend"
+    link: "#"
+    image: "images/socialverse/home.png"
+  - title: "Plateforme E-commerce"
+    desc: "Solution complète de commerce électronique avec paiement sécurisé et gestion des stocks."
+    tags: ["React", "Node.js"]
+    category: "Fullstack"
+    link: "#"
+    image: "images/Capture7.PNG"
+  - title: "Assistant juridique"
+    desc: "Application juridique pour la gestion des documents et des consultations."
+    tags: ["Vue.js", "API REST", "Chart.js"]
+    category: "Frontend"
+    link: "#"
+    image: "images/pt1.png"
+  - title: "Tisseur d'histoire"
+    desc: "Solution complète pour écrire et publier des livres avec format Epub et Pdf."
+    tags: ["React", "Node.js", "MongoDB", "Stripe"]
+    category: "Fullstack"
+    link: "#"
+    image: "images/pt6.png"
+  - title: "API de réseau social"
+    desc: "API de réseau social complète pour partager des publications et interagir."
+    tags: ["Django", "Ninja", "PostgreSQL"]
+    category: "Backend"
+    link: "#"
+    image: "images/Capture6.PNG"
+
+contact:
+  email: "kimku679@gmail.com"
+  phone: "+229 0194248190"
+  location: "Cotonou, Bénin"
+  social:
+    github: "https://github.com/kimku003"
+    linkedin: "https://www.linkedin.com/in/kim-ku-6164ba2a5/"
+    calendly: "https://calendly.com/kimku679/30min"
+    cv: "docs/kimku_Etouh_CV.pdf"

@@ -1,0 +1,8 @@
+baseURL = 'https://example.org/'
+locale = 'en-us'
+title = 'Kimku Etouh — Portfolio'
+
+[params]
+  name = 'Kim ku ETOUH'
+  title = 'Développeur Fullstack & Mobile'
+  tagline = 'Je crée des expériences web et mobiles modernes et interactives avec des technologies de pointe.'

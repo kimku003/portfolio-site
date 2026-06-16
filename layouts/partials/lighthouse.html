@@ -1,0 +1,32 @@
+<section class="section-padding pt-0 relative">
+  <div class="section-container">
+    <div class="glass-card p-10 md:p-14 reveal">
+      <div class="flex flex-col lg:flex-row items-center gap-10">
+        <div class="flex-1">
+          <span class="section-label">Performance</span>
+          <h2 class="font-display text-3xl md:text-4xl text-stone-50 mb-4">Performance Lighthouse</h2>
+          <p class="text-zinc-400 text-sm leading-relaxed">Scores indicatifs mesurés localement. Objectifs: LCP &lt; 2.5s, TBT &lt; 200ms, CLS &lt; 0.1.</p>
+        </div>
+        <div class="flex gap-6 md:gap-10">
+          {{ $lh := .Site.Data.portfolio.lighthouse }}
+          {{ range $label, $score := dict "Performance" $lh.performance "Best Practices" $lh.best_practices "Accessibilité" $lh.accessibility }}
+          <div class="text-center">
+            <div class="relative w-24 h-24 md:w-28 md:h-28">
+              <svg class="w-full h-full -rotate-90" viewBox="0 0 36 36">
+                <circle cx="18" cy="18" r="15.5" fill="none" stroke="currentColor" stroke-width="2" class="text-zinc-800"/>
+                <circle cx="18" cy="18" r="15.5" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-dasharray="{{ $score }} {{ sub 100 $score }}"
+                  stroke-dashoffset="0"
+                  class="text-amber transition-all duration-1000"
+                  stroke-linecap="round"/>
+              </svg>
+              <span class="absolute inset-0 flex items-center justify-center font-display text-2xl text-stone-100">{{ $score }}<span class="text-sm text-zinc-500">+</span></span>
+            </div>
+            <p class="text-zinc-400 text-xs mt-3 font-mono">{{ $label }}</p>
+          </div>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

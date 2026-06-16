@@ -1,0 +1,52 @@
+<section id="about" class="section-padding relative">
+  <div class="absolute top-0 right-0 w-96 h-96 bg-amber/3 rounded-full blur-3xl"></div>
+  <div class="section-container">
+    <div class="reveal">
+      <span class="section-label">À propos</span>
+      <h2 class="section-title mb-16">Qui suis-je</h2>
+    </div>
+
+    <div class="grid lg:grid-cols-5 gap-12 lg:gap-16 items-center">
+      <!-- Photo -->
+      <div class="lg:col-span-2 reveal stagger-1">
+        <div class="relative">
+          <div class="aspect-[3/4] rounded-2xl bg-gradient-to-br from-zinc-800 to-surface-light border border-zinc-800 overflow-hidden">
+            {{ if .Site.Data.portfolio.about.image }}
+            <img src="{{ .Site.Data.portfolio.about.image }}" alt="Kim ku ETOUH" class="w-full h-full object-cover" loading="lazy">
+            {{ else }}
+            <div class="w-full h-full flex items-center justify-center">
+              <span class="font-display text-6xl text-zinc-700">KE</span>
+            </div>
+            {{ end }}
+          </div>
+          <div class="absolute -bottom-4 -right-4 w-24 h-24 bg-amber/10 rounded-full blur-xl"></div>
+        </div>
+      </div>
+
+      <!-- Bio -->
+      <div class="lg:col-span-3 reveal stagger-2">
+        <p class="text-zinc-300 text-lg leading-relaxed mb-8">
+          {{ .Site.Data.portfolio.about.bio }}
+        </p>
+
+        <!-- Stats -->
+        <div class="grid grid-cols-2 gap-4 mb-8">
+          <div class="glass-card p-5 text-center">
+            <span class="block font-display text-3xl text-amber mb-1">3+</span>
+            <span class="text-zinc-500 text-xs font-mono tracking-wide">Années d'expérience</span>
+          </div>
+          <div class="glass-card p-5 text-center">
+            <span class="block font-display text-3xl text-amber mb-1">30+</span>
+            <span class="text-zinc-500 text-xs font-mono tracking-wide">Projets réalisés</span>
+          </div>
+        </div>
+
+        <!-- Philosophy -->
+        <div class="border-l-2 border-amber/50 pl-6 py-2">
+          <p class="text-zinc-400 text-sm italic leading-relaxed mb-3">{{ .Site.Data.portfolio.about.philosophy }}</p>
+          <p class="text-amber font-display text-lg">"{{ .Site.Data.portfolio.about.quote }}"</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
